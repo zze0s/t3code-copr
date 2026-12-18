@@ -1,7 +1,7 @@
 # Managed by scripts/update.sh. Do not edit these four lines by hand.
 %global base_version 0.1.17
-%global nightly_tag 20261217.6386
-%global deb_sha256 b0e84932408bf009e949ae7c33d027771ff2b20143d050fbd060e1a4918a6f93
+%global nightly_tag 20261218.6399
+%global deb_sha256 4555e6727ff476a9b9a1d52459dbfad95cc6ca1a47bd7a8087a236e9b9b4aa51
 %global pkg_rel 1
 
 %global upstream_version %{base_version}-nightly.%{nightly_tag}
